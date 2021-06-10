@@ -1,1 +1,1 @@
-[[Images/Java/NIO/JAVA_NIO_1.jpg "ALT TEXT"]]
+[[Images/Java/NIO/JAVA_NIO_1.jpg]]
