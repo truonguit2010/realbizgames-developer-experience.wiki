@@ -1,3 +1,7 @@
+# SpringBoot TomCat Application Server Setup
+
+Using Server with CPU 2 Cores - 4 Threads.
+
 [[/Images/Java/NIO/Java_NIO_1.jpg|ALT TEXT]]
 
 Why do we use CPU 2 Cores - 4 Threads? 
