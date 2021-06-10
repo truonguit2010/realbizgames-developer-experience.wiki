@@ -11,6 +11,8 @@ S: Yes, I have 2 questions for you. They are:
 
 Before we start, please take a look in the below picture.
 
+## CPU 2-Cores, 4-Threads
+
 [[/Images/Java/NIO/Java_NIO_1.jpg|ALT TEXT]]
 
  
