@@ -1,1 +1,19 @@
 [[/Images/Java/NIO/Java_NIO_1.jpg|ALT TEXT]]
+
+Why do we use CPU 2 Cores - 4 Threads? 
+
+Is It OK to set 2 Cores - 100 threads? => Yes, We can do it.
+
+One Core of the CPU is used to handle I/O process. As a CPU with 2 cores, the 
+
+
+- Anh tạm vẽ lại cái kiến trúc hiện tại mà JAVA mình đang sử dụng
+- TOMCAT hay NETTY đều giống na ná nhau
+- Tại sao lại 2 core 4 Threads , mình có thể settings 2 core 100 threads cũng được, ko có vấn đề gì nha
+- 1 CORE của CPU sẽ đảm nhiệm điều khiển I/O process
+- CPU bound là khái niệm mà 1 function chiếm dụng thời gian tính toán của CPU
+- Với server 2 core, thì năng lực xử lý I/O của nó tối đa chỉ là 2. Nên có setting lên 10 core, 100 threads thì nó vẫn là 2 core và xử lý đồng thời được 2 luồng I/O
+- Những gì đụng tới decode/encode nó sẽ ngốn CPU bound
+- Sau khi request đc decode nó sẽ được đưa vào xử lý ở một thread khác, thread này sẽ được lấy từ threadPool mà mình cấu hình là 4 threads hay 100 threads. Tùy vào nhu cầu sử dụng. Linux có thiết lập 1 process tối đa tạo đc N thread. 
+- Tạo thread quá nhiều sẽ ngốn RAM của hệ thống. 1 Thread đc sinh ra cần cấp phát stack memory và heap memory cho nó. Nên dựa vào yếu tố này, cần tránh tạo quá nhiều threads. Với 2 core, tối ưu là nên 4-10 threads là hiệu quả.
+- Khi 1 THREAD đươc sinh ra nó sẽ kết thúc khi toàn bộ function trong thread được xử lý xong. Nếu có 1 function xử lý quá lâu, thì thread sẽ dừng lại chờ cho tới khi function đó finish. Lúc này nếu có 1 request gửi đến, thì 1 THREAD mới lại được sinh ra trong POOL. Cứ như vậy POOL sẽ nhanh chóng đạt được giới hạn. Lúc này CPU sẽ lên 100% RAM đạt 100%
