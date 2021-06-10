@@ -21,6 +21,10 @@ Ok. Now, let start with the second question first. ***"Is It OK to set 2 Cores -
 1. **CPU bound:** is the concept that a function occupies CPU computation time. Encode/Decode is a very CPU-intensive operation.
 2. With a 2-core server, its maximum I/O processing capacity is only 2. We can set to 10 cores - 100 threads, it is still 2 cores and can handle 2 I/O threads concurrently.
 
+## Look and Feel
+[[/Images/Java/NIO/JAVA_NIO_2.jpg|ALT TEXT]]
+
+
 
 Is It OK to set 2 Cores - 100 threads? => Yes, We can do it.
 
@@ -38,6 +42,6 @@ One Core of the CPU is used to handle I/O process. As a CPU with 2 cores, the
 - Tạo thread quá nhiều sẽ ngốn RAM của hệ thống. 1 Thread đc sinh ra cần cấp phát stack memory và heap memory cho nó. Nên dựa vào yếu tố này, cần tránh tạo quá nhiều threads. Với 2 core, tối ưu là nên 4-10 threads là hiệu quả.
 - Khi 1 THREAD đươc sinh ra nó sẽ kết thúc khi toàn bộ function trong thread được xử lý xong. Nếu có 1 function xử lý quá lâu, thì thread sẽ dừng lại chờ cho tới khi function đó finish. Lúc này nếu có 1 request gửi đến, thì 1 THREAD mới lại được sinh ra trong POOL. Cứ như vậy POOL sẽ nhanh chóng đạt được giới hạn. Lúc này CPU sẽ lên 100% RAM đạt 100%
 
-[[/Images/Java/NIO/JAVA_NIO_2.jpg|ALT TEXT]]
+
 
 [[/Images/Java/NIO/JAVA_NIO_3.jpg|ALT TEXT]]
