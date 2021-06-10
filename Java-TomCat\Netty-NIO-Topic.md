@@ -15,7 +15,7 @@ Before we start, please take a look in the below picture.
 
 [[/Images/Java/NIO/Java_NIO_1.jpg|ALT TEXT]]
 
- 
+Ok. Now, let start with the second question first. ***"Is It OK to set 2 Cores - 100 threads?"*** Yes, We can do it. No problem! BUT... We need more information before do that.
 
 Is It OK to set 2 Cores - 100 threads? => Yes, We can do it.
 
