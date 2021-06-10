@@ -2,7 +2,7 @@
 
 > **Using Server with CPU 2 Cores - 4 Threads.**
 
-T: Do you have any questions about the answer?
+T: Do you have any questions about the answer?\
 S: Yes, I have 2 questions for you. They are:
 
 1. Why do we use CPU 2 Cores - 4 Threads?
