@@ -1,6 +1,6 @@
 # SpringBoot TomCat Application Server Setup
   
-> How do We set up our server about cores and threads?
+> How do We set up our server about cores and threads?\
 > **Using Server with CPU 2 Cores - 4 Threads.**
 
 T: Do you have any questions about the answer?\
