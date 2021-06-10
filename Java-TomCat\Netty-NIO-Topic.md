@@ -1,14 +1,18 @@
 # SpringBoot TomCat Application Server Setup
 
-> Using Server with CPU 2 Cores - 4 Threads.
+> **Using Server with CPU 2 Cores - 4 Threads.**
 
-dfd
-***
+T: Do you have any questions about the answer?
+S: Yes, I have 2 questions for you. They are:
 
+1. Why do we use CPU 2 Cores - 4 Threads?
+2. Is It OK to set 2 Cores - 100 threads?
+
+Before we start, please take a look in the below picture.
 
 [[/Images/Java/NIO/Java_NIO_1.jpg|ALT TEXT]]
 
-Why do we use CPU 2 Cores - 4 Threads? 
+ 
 
 Is It OK to set 2 Cores - 100 threads? => Yes, We can do it.
 
