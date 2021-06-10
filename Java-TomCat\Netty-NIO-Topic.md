@@ -17,9 +17,9 @@ Before we start, please take a look in the below picture.
 
 Ok. Now, let start with the second question first. ***"Is It OK to set 2 Cores - 100 threads?"*** Yes, We can do it. No problem! BUT... We need more information before do that.
 
-## Definitions
+## Definitions and Limits
 1. **CPU bound:** is the concept that a function occupies CPU computation time. Encode/Decode is a very CPU-intensive operation.
-
+2. With a 2-core server, its maximum I/O processing capacity is only 2. We can set to 10 cores - 100 threads, it is still 2 cores and can handle 2 I/O threads concurrently.
 
 
 Is It OK to set 2 Cores - 100 threads? => Yes, We can do it.
