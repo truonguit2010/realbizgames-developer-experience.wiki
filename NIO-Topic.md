@@ -17,3 +17,7 @@ One Core of the CPU is used to handle I/O process. As a CPU with 2 cores, the
 - Sau khi request đc decode nó sẽ được đưa vào xử lý ở một thread khác, thread này sẽ được lấy từ threadPool mà mình cấu hình là 4 threads hay 100 threads. Tùy vào nhu cầu sử dụng. Linux có thiết lập 1 process tối đa tạo đc N thread. 
 - Tạo thread quá nhiều sẽ ngốn RAM của hệ thống. 1 Thread đc sinh ra cần cấp phát stack memory và heap memory cho nó. Nên dựa vào yếu tố này, cần tránh tạo quá nhiều threads. Với 2 core, tối ưu là nên 4-10 threads là hiệu quả.
 - Khi 1 THREAD đươc sinh ra nó sẽ kết thúc khi toàn bộ function trong thread được xử lý xong. Nếu có 1 function xử lý quá lâu, thì thread sẽ dừng lại chờ cho tới khi function đó finish. Lúc này nếu có 1 request gửi đến, thì 1 THREAD mới lại được sinh ra trong POOL. Cứ như vậy POOL sẽ nhanh chóng đạt được giới hạn. Lúc này CPU sẽ lên 100% RAM đạt 100%
+
+[[/Images/Java/NIO/Java_NIO_2.jpg|ALT TEXT]]
+
+[[/Images/Java/NIO/Java_NIO_3.jpg|ALT TEXT]]
