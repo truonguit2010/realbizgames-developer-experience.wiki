@@ -24,3 +24,11 @@ As you can see, there are many components that included in a game. So I ask?
 
 [[/Images/LegoProject/LegoService.png|ALT TEXT]]
 
+# Start From Small, Achieve A BIG Result
+Build many separation-stable products are easier than building a big product at a time. 
+
+# How to achieve that?
+A Component must be:
+1. Stable
+2. Scalable
+
