@@ -1,6 +1,6 @@
 # The Lego Project
 
-!(Lego_Image)[/Images/LegoProject/Lego_Abstraction.jpeg]
+[[/Images/LegoProject/Lego_Abstraction.jpeg|ALT TEXT]]
 
 ## Introduction
 1. What is a lego-product?
